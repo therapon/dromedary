@@ -1,0 +1,116 @@
+/* Gthumb "NeatRound" style, v. 2005-02-25 */
+
+/* Common */
+
+body {
+	background-color: white;
+	color: black;
+}
+
+span.title {
+	font-weight: bold;
+	font-size: 150%;
+	color: #555555;
+}
+
+span.page_index {
+	font-weight: bold;
+	font-size: small;
+	color: #969696;
+}
+
+span.file_name {
+	font-family: monospace;
+}
+
+span.copyright {
+	font-size: small;
+	color: #969696;
+}
+
+
+/* image.gthtml */
+
+
+img.preview {
+	border-style: none;
+}
+
+img.thumbnail {
+	border-style: none;
+}
+
+div.preview_comment {
+	text-align: justify;
+}
+
+span.comment {
+	font-size: small;
+}
+
+div.properties {
+	width: 80%;
+}
+
+span.property {
+	font-size: small;
+	font-weight: bold;
+	color: #969696;
+}
+
+span.property_value {
+	font-size: small;
+}
+
+/* index.gthtml */
+
+td.td_index {
+	color: #969696;
+}
+
+td.td_index span.image_dim {
+	font-weight: bold;
+}
+
+
+/* links */
+
+a:link { 
+	font-weight: bold;
+	text-decoration: none;
+	color: black;
+}
+
+a:visited { 
+	font-weight: bold;
+	text-decoration: none;
+	color: black;
+}
+
+a:hover {
+	font-weight: bold;
+	text-decoration: none;
+	color: #FFD700;
+}
+
+
+/*
+     FILE ARCHIVED ON 18:06:23 Dec 05, 2012 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 21:27:07 Dec 02, 2025.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.927
+  exclusion.robots: 0.03
+  exclusion.robots.policy: 0.012
+  esindex: 0.013
+  cdx.remote: 17.355
+  LoadShardBlock: 304.138 (3)
+  PetaboxLoader3.resolve: 347.863 (5)
+  PetaboxLoader3.datanode: 215.603 (5)
+  load_resource: 301.66 (2)
+*/

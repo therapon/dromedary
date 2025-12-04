@@ -1,0 +1,124 @@
+
+<html>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-fork-ribbon-css/0.2.3/gh-fork-ribbon.min.css" />
+    <div class="github-fork-ribbon right-bottom" data-ribbon="Archived">Archived</div>
+
+<h1>
+    Dromedary: An extension to the Chamo editor
+  </h1>
+  <table cellpadding="20">
+    <tr>
+      <td valign="top">
+        <p> <a href="index.html">About</a> </p>
+        <p> <a href="features.html">Features</a> </p>
+        <p> <a href="webalbum/test.html">Screenshots</a> </p>
+        <p> <a href="download.html">Download</a> </p>
+        <p> <a href="contact.html">Contact</a> </p>
+      </td>
+      <td>
+        <p>
+        Dromedary has the same <a href="https://zoggy.frama.io/chamo/">dependencies</a>
+        as Chamo and <b>requires</b> that you have the OCaml language
+        (version 3.09) locally compiled and installed.  You can get the
+        source code for Dromedary from :
+
+        <ul>
+          <li>
+          the osp svn repository:
+          <pre>
+ svn co svn://osprepo.janestcapital.com/osp/2007/dromedary/trunk/src/cameleon_1.9.18/
+</pre>
+          </li>
+          <li> as a compressed <a href="cameleon-dromedary.tar.gz">tarball</a>
+          </li>
+        </ul>
+        Here is a sequence of steps to get Dromedary up and running"
+        </p>
+
+        <ol>
+          <li> Compile OCaml 3.09.3 with tk support (needs tk-dev)
+          <ol type="a">
+            <li> <code>./configure</code> </li>
+            <li> <code>make world</code></li>
+            <li> <code>make world.opt</code>    [OPTIONAL] </li>
+            <li> <code>make install</code>  </li>
+          </ol>
+
+          </li>
+          <li> Compile lablgtk  (needs libglade)
+          <ol type="a">
+            <li><code> ./configure</code></li>
+            <li><code> make world</code> </li>
+            <li><code> make install</code> </li>
+          </ol>
+
+          </li>
+          <li> Compile lablgtksourceview (needs gtksourceview)
+          <ol type="a">
+            <li><code> ./configure</code></li>
+            <li><code> make world</code> </li>
+            <li><code> make install</code> </li>
+          </ol>
+
+          </li>
+          <li> Compile findlib
+          <ol type="a">
+            <li><code> ./configure</code></li>
+            <li><code> make all</code></li>
+            <li><code> make install</code> </li>
+          </ol>
+
+          </li>
+          <li> Compile pcre-ocaml (needs findlib)
+          <ol type="a">
+            <li> make</code> </li>
+          <li><code> make world</code> </li>
+          <li><code> make install</code> </li>
+        </ol>
+
+        </li>
+        <li> Compile xml-light
+        <ol type="a">
+          <li><code> make install</code></li>
+        </ol>
+
+        </li>
+        <li> Compile cameleon
+        <ol type="a">
+          <li> ./configure --with-ocaml-src-dir=../../ocaml-3.09.3</code> </li>
+        <li><code> make all</code> </li>
+        <li> <code>make install</code> </li>
+      </ol>
+
+      </li>
+    </ol>
+
+    <p>
+    Once you are done the binaries are located at
+    </p>
+
+  <pre>
+    cameleon_1.9.18/src/chamo.byte
+    cameleon_1.9.18/src/cameleon2.byte
+</pre>
+
+    <p>
+    Start chamo by executing
+    </p>
+  <pre>
+
+    ./chamo.byte test.ml
+</pre>
+
+
+    <p>
+    Once inside chamo you can use <code>Ctrl-x Ctrl-f</code> to open a new file. Enjoy!
+    </p>
+
+  </td>
+</tr>
+  </table>
+
+
+</html>
